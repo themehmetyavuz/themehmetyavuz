@@ -22,8 +22,8 @@
 ## 🛠️ Teknik Yetenekler
 
 ### Veri & BI
-`Power BI` `DAX` `Power Query` `SQL` `Oracle SQL Developer` `T-SQL` `PL/SQL` `ETL/ELT`  
-`Veri Modelleme` `Veri Görselleştirme` `Dashboard Tasarımı` `Star Schema` `Snowflake`
+`Power BI` `DAX` `Power Query` `SQL` `Oracle SQL Developer` `ETL/ELT`  
+`Veri Modelleme` `Veri Görselleştirme` `Dashboard Tasarımı`
 
 ### Analiz & Kod
 `Python` `Pandas` `Jupyter Notebook` `EViews` `ARIMA` `Cointegration` `Granger Causality`  
@@ -32,10 +32,10 @@
 ### Finans & Operasyon
 `Finansal Raporlama` `Nakit Akışı Yönetimi` `Bütçe & Forecasting` `Kredi/Borç Yönetimi`  
 `Banka İlişkileri` `Teminat/Risk Takibi` `SGK/Vergi İşlemleri` `İthalat Maliyet Yönetimi`  
-`Stok Değerleme` `Süreç İyileştirme` `SOP/Standartlaştırma` `ERP (Logo, Zirve)`
+`Stok Değerleme` `Süreç İyileştirme` `ERP (Zirve)`
 
 ### Araçlar
-`Excel (Power Pivot, Power Query, XLOOKUP)` `Google Sheets (Apps Script)` `CRM` `Git` `VS Code`
+`Excel (Power Pivot, Power Query, XLOOKUP)` `Google Sheets (Apps Script)` `CRM`
 
 ---
 
