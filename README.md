@@ -70,5 +70,4 @@
 
 ---
 
-> *"Veri sadece rakamdır; anlamsız. Anlamlandıran insan, karar verendir."*  
 > **— Sürekli öğrenen, finans ve teknolojiyi birleştiren bir profesyonelim.**
