@@ -1,4 +1,4 @@
-# Merhaba, Ben Mehmet Yavuz 👋
+# Merhaba, Ben Mehmet 👋
 
 **Finansal Raporlama Uzmanı** • **Power BI / SQL / Excel / Python** • **Veri Analitiği & Otomasyon**  
 7+ yıl deneyimle finansal veriyi stratejik karara dönüştürüyorum.
